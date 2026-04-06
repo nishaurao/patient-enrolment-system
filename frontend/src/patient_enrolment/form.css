@@ -1,0 +1,119 @@
+body {
+  background-color: #f4f7fb;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 75%;
+  margin: 40px auto;
+}
+
+.pageTitle {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+.formTable {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.tableHeader {
+  display: flex;
+  background-color: #2563eb;
+  color: white;
+  font-weight: bold;
+}
+
+.headerCell {
+  width: 50%;
+  padding: 14px 16px;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.headerCell:last-child {
+  border-right: none;
+}
+
+.tableRow {
+  display: flex;
+  border-top: 1px solid #e5e7eb;
+}
+
+.labelCell {
+  width: 30%;
+  padding: 16px;
+  background-color: #f8fafc;
+  font-weight: 600;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+}
+
+.valueCell {
+  width: 70%;
+  padding: 12px 16px;
+}
+
+.formInput {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.formInput:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+.errorText {
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: 6px;
+  margin-bottom: 0;
+}
+
+.buttonSection {
+  padding: 20px;
+  text-align: center;
+  background-color: #f8fafc;
+  border-top: 1px solid #e5e7eb;
+}
+
+.submitButton {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.submitButton:hover {
+  background-color: #1d4ed8;
+}
+
+.successBox {
+  text-align: center;
+  padding: 30px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: white;
+}
+.successMessageBlock{
+  background-color: "#f0fff4" ;
+}
+.failedMessageBlock{
+  background: "#fff5f5";
+}

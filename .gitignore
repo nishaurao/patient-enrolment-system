@@ -1,0 +1,20 @@
+# Prerequisites: ignore the "heavy" stuff
+node_modules/
+build/
+.gradle/
+bin/
+out/
+
+# IDE & System Files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.log
+
+# Sensitive Data (Environment variables)
+.env
+.env.local
+
+# Optional: compiled Java files
+*.class
